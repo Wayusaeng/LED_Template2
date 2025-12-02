@@ -1,3 +1,4 @@
+/*ถ้าจะใช้ลบบรรทัดแรกและบรรทัดสุดท้ายนี้ออก
 #include <Arduino.h>
 
 void setup() {
@@ -18,3 +19,4 @@ void loop() {
   digitalWrite(D3, LOW);   // ติด
   delay(5000);
 }
+*/
